@@ -10,7 +10,16 @@ A native iOS weather application built with Swift, UIKit, Storyboards and MVC.
 - Weather data provided by Open-Meteo.
 
 ## Run locally
-Open WeatherApp.xcodeproj in Xcode, select an iOS simulator and run the WeatherApp scheme. An internet connection is needed for live weather data. The recovered project was built and launched successfully on Xcode 27.3 / iOS 27.3.
+
+```bash
+git clone https://github.com/Shumail-Shehzad/WeatherApp-Clean.git
+cd WeatherApp-Clean
+open WeatherApp.xcodeproj
+```
+
+Select the WeatherApp scheme and an iPhone simulator in Xcode, then press Run.
+
+An internet connection is required for live Open-Meteo data. Search for a city, check the current conditions, and try an invalid city or a temporarily unavailable connection to observe the error state. The recovered project was built and launched successfully during local verification.
 
 ## Launch screen
 ![Initial city search screen](Screenshots/01-Launch.png)
